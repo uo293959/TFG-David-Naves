@@ -1,0 +1,26 @@
+============================================================
+NSGA-II - Resumen de la ejecución
+============================================================
+
+Semilla (seed): 1234
+Población:      300
+Generaciones:   300
+SBX:            prob=0.9, eta=15
+PM:             prob=1/20, eta=20
+
+Tiempo total:   3995.6 s
+
+Soluciones en res.X:            300
+Soluciones NO dominadas reales: 300
+
+Hipervolumen:
+  Ref point (nadir + 10% del rango): [-44.79143680627647, 122.19031248646976, 14.69396129367854]
+  HV inicial:            23539.2796
+  HV final:              60962.9082
+  Factor de crecimiento: x2.59
+  Gen. para 99 % HV:     211
+
+Rangos finales (frente):
+  CN   : [49.10, 67.78]
+  IV   : [1.49, 100.43]
+  CFPP : [-12.25, 7.47]

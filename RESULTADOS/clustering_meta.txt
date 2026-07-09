@@ -1,0 +1,24 @@
+Semilla aleatoria (random_state): 1234
+
+PCA a 5 componentes:
+  Varianza explicada total: 0.9235 (92.35%)
+  Varianza por componente: [0.4272, 0.2364, 0.1251, 0.093, 0.0417]
+
+DBSCAN(eps=6, min_samples=10):
+  Clusters identificados: 10
+  Muestras ruido (-1):    265 de 646
+  Distribución de muestras por cluster:
+    Cluster  -1: 265 muestras
+    Cluster   0: 122 muestras
+    Cluster   1: 49 muestras
+    Cluster   2: 67 muestras
+    Cluster   3: 44 muestras
+    Cluster   4: 12 muestras
+    Cluster   5: 14 muestras
+    Cluster   6: 36 muestras
+    Cluster   7: 12 muestras
+    Cluster   8: 14 muestras
+    Cluster   9: 11 muestras
+
+Familias totales en BBDD: 146
+Familias con >= 10 muestras: 14

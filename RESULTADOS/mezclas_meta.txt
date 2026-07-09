@@ -1,0 +1,24 @@
+============================================================
+Mezclas - Resumen comparativo de variantes
+============================================================
+
+Soluciones procesadas:    300
+Candidatos por solución:  50
+Umbral componente activo: peso > 0.01
+Tiempo total: 2055.5 s
+
+Error de ajuste ||Aw - x_target||:
+  Match dir.   media=15.5420  mediana=15.5846  p95=22.7464  max=32.5571
+  Libre        media=8.4208  mediana=7.5775  p95=15.5412  max=22.4441
+  Ternaria     media=8.3642  mediana=7.4431  p95=14.8949  max=17.4111
+  Binaria      media=9.3315  mediana=8.3974  p95=15.2489  max=17.5206
+
+Mejoran al match directo:
+  Libre:    96.7%
+  Ternaria: 100.0%
+  Binaria:  100.0%
+
+Sobrecoste medio ternaria vs libre: -0.67%
+Sobrecoste medio binaria vs libre:  10.81%
+
+Nº medio de componentes activos (variante libre): 4.20

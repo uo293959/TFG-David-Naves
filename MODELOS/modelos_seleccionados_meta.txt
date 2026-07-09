@@ -1,0 +1,24 @@
+======================================================================
+Selección de modelos finales (menor MSE en CV anidada)
+======================================================================
+
+Semilla (random_state): 1234
+
+Propiedad:        Cetane Number
+Modelo elegido:   RandomForest
+Hiperparámetros:  {'max_depth': 10, 'n_estimators': 200, 'random_state': 1234}
+MSE / MAE / R²:   19.332 / 2.896 / 0.589
+N. muestras:      484
+----------------------------------------------------------------------
+Propiedad:        Indice Yodo [gI2/100g]
+Modelo elegido:   SVR_RBF
+Hiperparámetros:  {'C': 100, 'gamma': 'scale'}
+MSE / MAE / R²:   287.653 / 9.695 / 0.789
+N. muestras:      275
+----------------------------------------------------------------------
+Propiedad:        Cold filter plugging point [C]
+Modelo elegido:   RandomForest
+Hiperparámetros:  {'max_depth': 10, 'n_estimators': 100, 'random_state': 1234}
+MSE / MAE / R²:   27.882 / 3.791 / 0.574
+N. muestras:      232
+----------------------------------------------------------------------

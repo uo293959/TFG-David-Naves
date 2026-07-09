@@ -1,0 +1,7 @@
+Asignación del frente de Pareto a clusters de la BBDD
+Criterio: vecino más cercano en el espacio PCA-5D
+=======================================================
+
+  Ruido       : 135 soluciones (45.0%)
+  Cluster 1   :   5 soluciones (1.7%)
+  Cluster 5   : 160 soluciones (53.3%)
